@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 5 – Button Styling Collection</title>
+  <style>
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      margin: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .primary { background: linear-gradient(45deg, #007bff, #00bcd4); }
+    .success { background: linear-gradient(45deg, #4caf50, #8bc34a); }
+    .danger { background: linear-gradient(45deg, #f44336, #ff9800); }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+    .btn:focus { outline: 2px solid #000; }
+    .btn:disabled { background: #bbb; }
+  </style>
+</head>
+<body>
+  <h2>Task 5: Button Styling Collection</h2>
+  <button class="btn primary">Primary</button>
+  <button class="btn success">Success</button>
+  <button class="btn danger">Danger</button>
+  <button class="btn primary" disabled>Disabled</button>
+</body>
+</html>

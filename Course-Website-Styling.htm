@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 12 – Course Website Styling</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 40px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    tr:nth-child(even) { background: #f9f9f9; }
+    tr:hover { background: #e3f2fd; }
+    .lec { color: blue; font-weight: bold; }
+    .lab { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>Task 12: Course Website Styling</h2>
+  <table>
+    <tr><th>Course</th><th>Type</th><th>Time</th></tr>
+    <tr><td>Web Technologies</td><td class="lec">Lecture</td><td>8:00 AM</td></tr>
+    <tr><td>Web Technologies Lab</td><td class="lab">Lab</td><td>10:30 AM</td></tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 1 – CSS Selectors Practice</title>
+  <style>
+    /* Basic Selectors */
+ p { color: #333; }
+ #unique { color: red; }
+    .highlight { background: yellow; }
+    div span { color: green; }
+    * { box-sizing: border-box; }
+
+ /* Attribute Selectors */
+         a[target="_blank"] { color: purple; }
+             input[type="text"] { border: 2px solid blue; }
+            img[alt~="demo"] { border: 2px dashed orange; }
+
+         /* Combinators */
+             div > p { font-weight: bold; }
+        h3 + p { color: darkblue; }
+          h3 ~ p { font-style: italic; }
+     ul li:first-child { color: crimson; }
+
+ /* Pseudo-classes */
+     a:hover { text-decoration: underline; }
+         input:focus { background: #e3f2fd; }
+         li:nth-child(2) { background: #f0f8ff; }
+      button:disabled { background: #ccc; }
+      p:first-of-type { font-size: 1.2em; }
+
+    /* Pseudo-elements */
+    h2::before { content: "🎯 "; }
+    h2::after { content: " 🧠"; }
+  </style>
+</head>
+<body>
+  <h2>Task 1: CSS Selectors Practice</h2>
+  <div>
+ <p>This is a paragraph using element selector.</p>
+        <p id="unique">Styled with ID selector.</p>
+        <p class="highlight">Styled with class selector.</p>
+    <span>Span inside div → descendant selector.</span><br><br>
+    <a href="#" target="_blank">External Link</a>
+    <ul>
+      <li>Item 1</li>
+      <li>Item 2</li>
+      <li>Item 3</li>
+    </ul>
+    <input type="text" placeholder="Enter text">
+    <button disabled>Disabled</button>
+  </div>
+</body>
+</html>

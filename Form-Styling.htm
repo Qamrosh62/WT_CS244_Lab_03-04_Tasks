@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 6 – Form Styling</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 40px; }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 300px;
+    }
+    input, select, button {
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      transition: 0.3s;
+    }
+    input:focus, select:focus {
+      border-color: #004aad;
+      background: #f0f8ff;
+    }
+    .error { border-color: red; background: #ffe6e6; }
+    .success { border-color: green; background: #e8f5e9; }
+    button {
+      background: linear-gradient(45deg, #4caf50, #8bc34a);
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover { transform: scale(1.05); }
+  </style>
+</head>
+<body>
+  <h2>Task 6: Form Styling</h2>
+  <form>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email" class="error">
+    <input type="password" placeholder="Password" class="success">
+    <select>
+      <option>Select Semester</option>
+      <option>Semester 1</option>
+      <option>Semester 2</option>
+      <option>Semester 3</option>
+      <option>Semester 4</option>
+      <option>Semester 5</option>
+      <option>Semester 6</option>
+      <option>Semester 7</option>
+    </select>
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>

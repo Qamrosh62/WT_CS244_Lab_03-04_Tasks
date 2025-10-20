@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 7 – Card Component Design</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 40px; }
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      width: 220px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      overflow: hidden;
+      background: white;
+    }
+    .card:hover { transform: scale(1.05); }
+    .card img { width: 100%; height: 140px; object-fit: cover; }
+    .card-content { padding: 10px; }
+    .btn {
+      background: #004aad;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h2>Task 7: Card Component Design</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://picsum.photos/200" alt="">
+      <div class="card-content">
+        <h4>Product A</h4>
+        <p>High quality product.</p>
+        <button class="btn">Buy Now</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/201" alt="">
+      <div class="card-content">
+        <h4>Product B</h4>
+        <p>Affordable and stylish.</p>
+        <button class="btn">View</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

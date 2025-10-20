@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 3 – Background Gallery</title>
+  <style>
+    body { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 10px; padding: 20px; }
+    .bg { height: 150px; border-radius: 10px; }
+    .solid { background: #004aad; }
+    .image { background: url('https://picsum.photos/300/200') repeat; }
+    .linear { background: linear-gradient(45deg, #ff8a00, #e52e71); }
+    .radial { background: radial-gradient(circle, #2193b0, #6dd5ed); }
+    .multi {
+      background: url('https://picsum.photos/300/200') no-repeat center/cover, linear-gradient(#00000080,#00000080);
+      background-blend-mode: multiply;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg solid"></div>
+  <div class="bg image"></div>
+  <div class="bg linear"></div>
+  <div class="bg radial"></div>
+  <div class="bg multi"></div>
+</body>
+</html>
